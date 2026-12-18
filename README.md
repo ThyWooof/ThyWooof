@@ -10,6 +10,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-joao--mendes--gdev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-mendes-gdev)
 [![GitHub](https://img.shields.io/badge/GitHub-ThyWooof-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ThyWooof)
+[![itch.io](https://img.shields.io/badge/itch.io-games--by--woof-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://games-by-woof.itch.io/)
 
 </div>
 
