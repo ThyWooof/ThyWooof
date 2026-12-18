@@ -22,7 +22,7 @@ I'm a mobile development student building skills in **web development** and **ga
 - 🌱 Currently building **[Sprout & Feast](https://github.com/ThyWooof/Sprout-and-Feast)**, a cozy farming game in raw HTML/CSS/JavaScript — my final project, no engine, every system understood from scratch
 - 🎮 Favourite genres: **roguelikes** and **tower defenses** — if it has runs, builds and a little army, I'm home
 - 🔥 Prototyped **[The Little Flame](https://github.com/ThyWooof/The-Little-Flame)**, a mobile roguelite in Godot: survive 5 minutes until sunrise
-- 🤖 Also into the practical stuff: robotics tooling, Linux setups, APIs and how services talk to each other
+- 🤖 Fascinated by AI assistants and agents — and by using them ethically: as collaborators that teach and build *with* you, never crutches that replace learning
 - 💼 Looking for a **curricular internship starting March 2027** (5 months / 800 hours) in web or game development — Porto or remote
 
 > *"Game enough to matter, web enough to develop."*
