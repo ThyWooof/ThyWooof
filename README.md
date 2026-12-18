@@ -1,5 +1,6 @@
 <div align="center">
 
+
 # Hi, I'm João Mendes 👋
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=F59E0B&center=true&vCenter=true&width=560&lines=Web+Development+%C2%B7+Game+Development;Building+cozy+games+in+raw+JavaScript;Roguelikes+%2B+Tower+Defenses+%3D+home;Game+enough+to+matter%2C+web+enough+to+develop" alt="Typing animation" />
