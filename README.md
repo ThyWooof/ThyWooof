@@ -3,7 +3,7 @@
 
 # Hi, I'm João Mendes 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=F59E0B&center=true&vCenter=true&width=560&lines=Web+Development+%C2%B7+Game+Development;Building+cozy+games+in+raw+JavaScript;Roguelikes+%2B+Tower+Defenses+%3D+home;Game+enough+to+matter%2C+web+enough+to+develop" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=F59E0B&center=true&vCenter=true&width=560&lines=Web+Development+%C2%B7+Game+Development;Building+cozy+games+in+Godot+%2B+JavaScript;Roguelikes+%2B+Tower+Defenses+%3D+home;Game+enough+to+matter%2C+web+enough+to+develop" alt="Typing animation" />
 
 📍 Porto, Portugal · 🎓 Mobile Device Development student at ISTEC Porto
 
@@ -19,7 +19,7 @@
 
 I'm a mobile development student building skills in **web development** and **game development** — the two feed each other. I learn by building: small, finished, honest projects over big unfinished promises.
 
-- 🌱 Currently building **[Sprout & Feast](https://github.com/ThyWooof/Sprout-and-Feast)**, a cozy farming game in raw HTML/CSS/JavaScript — my final project, no engine, every system understood from scratch
+- 🌱 Currently building **[Sprout & Feast](https://github.com/ThyWooof/Sprout-and-Feast)**, a cozy farming game in Godot/GDScript with a JavaScript companion website — my final project
 - 🎮 Favourite genres: **roguelikes** and **tower defenses** — if it has runs, builds and a little army, I'm home
 - 🔥 Prototyped **[The Little Flame](https://github.com/ThyWooof/The-Little-Flame)**, a mobile roguelite in Godot: survive 5 minutes until sunrise
 - 🤖 Fascinated by AI assistants and agents — and by using them ethically: as collaborators that teach and build *with* you, never crutches that replace learning
@@ -33,7 +33,7 @@ I'm a mobile development student building skills in **web development** and **ga
 
 | Project | What it is | Stack | Status |
 |---|---|---|---|
-| 🌱 **[Sprout & Feast](https://github.com/ThyWooof/Sprout-and-Feast)** | Cozy 7-day farming game: grow, sell, and score a banquet by total food value | Raw JavaScript · HTML · CSS · Canvas | 🚧 In progress — final project |
+| 🌱 **[Sprout & Feast](https://github.com/ThyWooof/Sprout-and-Feast)** | Cozy 7-day farming game: grow, sell, and score a banquet by total food value | Godot · GDScript · JavaScript website | 🚧 In progress — final project |
 | 🔥 **[The Little Flame](https://github.com/ThyWooof/The-Little-Flame)** | Mobile-first roguelite: your heat melts slimes, wood heals, survive to sunrise | Godot · GDScript | 🧪 Working prototype |
 | 🤖 **[Robuntu](https://github.com/ThyWooof/Robuntu-Project)** | Robotics-focused Ubuntu image & setup toolkit for ROS / Arduino / UAV work | Shell · Linux · Cubic | ✅ Working toolkit |
 | 📚 **[Projeto PDMIII](https://github.com/ThyWooof/Projeto-PDMIII)** | Library management software, final project for Mobile Programming III | Flutter · Dart · Supabase | 🎓 Course project |
